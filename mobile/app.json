@@ -9,7 +9,7 @@
     "userInterfaceStyle": "dark",
     "ios": {
       "icon": "./assets/expo.icon",
-      "bundleIdentifier": "com.moqsample.app",
+      "bundleIdentifier": "net.hacusk.expo-moq-transceiver",
       "infoPlist": {
         "NSLocalNetworkUsageDescription": "同じWi-Fi上のMoQリレーに接続するために使います。",
         "NSAppTransportSecurity": {
@@ -18,7 +18,7 @@
       }
     },
     "android": {
-      "package": "com.moqsample.app",
+      "package": "net.hacusk.expo_moq_transceiver",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -50,7 +50,10 @@
           "enableBackgroundPlayback": false
         }
       ],
-      "./plugins/with-cleartext-relay.js"
+      "./plugins/with-cleartext-relay.js",
+      "./plugins/with-android-build-properties.js",
+      "./plugins/with-moq-current-activity.js",
+      "./plugins/with-ios-module-name.js"
     ],
     "experiments": {
       "typedRoutes": true,

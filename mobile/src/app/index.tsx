@@ -100,9 +100,7 @@ export default function JoinScreen() {
               style={styles.input}
             />
             <Text style={styles.hint}>
-              Cloudflare のリレーは
-              https://draft-18.cloudflare.mediaoverquic.com/発行したトークン
-              です。話す人には publish と subscribe の両方が付いたトークンを使います。
+              初期値の cdn.moq.dev/anon は公開リレーです。同じコードを入れた人なら誰でも参加できます。
             </Text>
           </View>
 

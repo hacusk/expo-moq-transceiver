@@ -25,6 +25,10 @@ In the output, you'll find options to open the app in a
 
 You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
 
+## Relay
+
+The app uses the public MoQ relay `https://cdn.moq.dev/anon` by default. Enter the same code on each device to join the same channel. The relay is open to anyone, and the room code is the only thing that separates groups. You can still enter another MoQ relay URL on the join screen.
+
 ## Get a fresh project
 
 When you're ready, run:
